@@ -17,8 +17,10 @@ export function getCurrentPageId() {
   return match ? match[1] : 'home';
 }
 
-export function createNav() {
+export function populateNav() {
   const currentPageId = getCurrentPageId();
+  const header = document.getElementById('site-header');
+  if (!header) return;
 
   const navLinksHtml = NAV_LINKS.filter(l => l.id !== 'home').map(link => {
     const isActive = link.id === currentPageId;
@@ -30,8 +32,6 @@ export function createNav() {
     return `<a href="${link.href}" class="block px-6 py-3 text-base font-medium ${isActive ? 'text-primary bg-primary/10' : 'text-slate-300 hover:text-white hover:bg-white/5'} transition-colors">${link.label}</a>`;
   }).join('\n');
 
-  const header = document.createElement('header');
-  header.className = 'sticky top-0 z-50 w-full border-b border-white/5 bg-background-dark/80 backdrop-blur-md';
   header.innerHTML = `
     <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
       <a href="/index.html" class="flex items-center gap-3 hover:opacity-90 transition-opacity">
@@ -77,7 +77,8 @@ export function createNav() {
     </nav>
   `;
 
-  return { header, overlay, mobileMenu };
+  document.body.appendChild(overlay);
+  document.body.appendChild(mobileMenu);
 }
 
 export function initMobileMenu() {

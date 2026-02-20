@@ -1,4 +1,4 @@
-import { createNav, initMobileMenu } from './components/nav.js';
+import { populateNav, initMobileMenu } from './components/nav.js';
 import { createFooter } from './components/footer.js';
 
 // Initialize shared components
@@ -9,11 +9,8 @@ function initApp() {
   // Get the page content (everything inside #page-content)
   const pageContent = document.getElementById('page-content');
 
-  // Insert nav at the top of app
-  const { header, overlay, mobileMenu } = createNav();
-  app.insertBefore(header, app.firstChild);
-  document.body.appendChild(overlay);
-  document.body.appendChild(mobileMenu);
+  // Populate the static header with nav content (header already in HTML)
+  populateNav();
 
   // Append footer at end
   app.appendChild(createFooter());
