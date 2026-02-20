@@ -1,5 +1,29 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* ========================================
-   Shared Styles - 2026 具身智能研究报告
+   Theme - 2026 具身智能研究报告
+   ======================================== */
+
+@theme {
+  --color-primary: #0d59f2;
+  --color-primary-glow: #4d4dff;
+  --color-accent-purple: #8b5cf6;
+  --color-accent-cyan: #06b6d4;
+  --color-accent: #00f0ff;
+  --color-background-light: #f5f6f8;
+  --color-background-dark: #050a10;
+  --color-surface-dark: #0a0f1e;
+  --color-card-dark: #111318;
+  --color-card-border: #1e293b;
+
+  --font-display: "Space Grotesk", "Noto Sans SC", sans-serif;
+  --font-sans: "Noto Sans SC", "Noto Sans", sans-serif;
+}
+
+/* ========================================
+   Base Styles
    ======================================== */
 
 /* Custom Scrollbar */
@@ -16,6 +40,10 @@ body {
 h1, h2, h3, h4, h5, h6, .font-display {
   font-family: 'Space Grotesk', 'Noto Sans SC', sans-serif;
 }
+
+/* ========================================
+   Component Styles
+   ======================================== */
 
 /* Glass Card */
 .glass-card {
@@ -82,6 +110,10 @@ h1, h2, h3, h4, h5, h6, .font-display {
   -webkit-mask-image: linear-gradient(to bottom, transparent, 5%, black, 95%, transparent);
 }
 
+/* ========================================
+   Animations
+   ======================================== */
+
 /* Scanline Animation */
 @keyframes scanline {
   0% { transform: translateY(-100%); }
@@ -121,6 +153,10 @@ h1, h2, h3, h4, h5, h6, .font-display {
 .delay-300 { animation-delay: 0.3s; }
 .delay-400 { animation-delay: 0.4s; }
 .delay-500 { animation-delay: 0.5s; }
+
+/* ========================================
+   Navigation
+   ======================================== */
 
 /* Active nav link */
 .nav-link-active {
