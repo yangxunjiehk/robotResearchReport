@@ -1,5 +1,3 @@
-import './styles/shared.css';
-import './components/tailwind-config.js';
 import { createNav, initMobileMenu } from './components/nav.js';
 import { createFooter } from './components/footer.js';
 
