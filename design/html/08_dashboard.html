@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 6: Macro Resonance - Embodied Intelligence Report</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "secondary": "#00f0ff", // Electric Cyan
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#101622",
+                        "surface-dark": "#1b1f27",
+                        "border-dark": "#282e39"
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Noto Sans SC", sans-serif;
+        }
+        .font-display {
+            font-family: "Space Grotesk", sans-serif;
+        }
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #101622;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #282e39;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3b4354;
+        }
+        .glass-effect {
+            background: rgba(27, 31, 39, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .blueprint-grid {
+            background-image: linear-gradient(rgba(13, 89, 242, 0.05) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(13, 89, 242, 0.05) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col overflow-x-hidden selection:bg-primary selection:text-white">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 border-b border-border-dark glass-effect px-6 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">smart_toy</span>
+</div>
+<h1 class="text-white text-lg font-bold tracking-tight">具身智能研究院 <span class="opacity-50 font-normal text-sm ml-2 hidden sm:inline-block">Embodied Intelligence Research</span></h1>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<nav class="flex items-center gap-6">
+<a class="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="#">首页</a>
+<a class="text-sm font-medium text-white transition-colors" href="#">报告目录</a>
+<a class="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="#">关于我们</a>
+</nav>
+<button class="bg-primary hover:bg-blue-600 text-white text-sm font-bold py-2 px-5 rounded-lg transition-all shadow-[0_0_15px_rgba(13,89,242,0.3)]">
+                    下载报告
+                </button>
+</div>
+<button class="md:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Header -->
+<section class="relative pt-20 pb-12 px-6 overflow-hidden">
+<!-- Background Elements -->
+<div class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[100px] -z-10 translate-x-1/2 -translate-y-1/2"></div>
+<div class="absolute bottom-0 left-0 w-[300px] h-[300px] bg-secondary/5 rounded-full blur-[80px] -z-10 -translate-x-1/3 translate-y-1/3"></div>
+<div class="max-w-5xl mx-auto">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/30 bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-6 font-display">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                    Chapter 06
+                </div>
+<h1 class="text-4xl md:text-6xl font-black text-white leading-tight mb-4 tracking-tight">
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-slate-400">第六章：宏观共振</span>
+</h1>
+<p class="text-xl md:text-2xl text-slate-400 font-light max-w-3xl leading-relaxed">
+                    政策标准体系建设与产学研生态的全面护航
+                </p>
+<div class="h-1 w-20 bg-gradient-to-r from-primary to-secondary mt-8 rounded-full"></div>
+</div>
+</section>
+<!-- National Policy Blueprint -->
+<section class="py-12 px-6">
+<div class="max-w-5xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+<div>
+<h2 class="text-2xl md:text-3xl font-bold text-white flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">policy</span>
+                            工信部2026指南：顶层设计蓝图
+                        </h2>
+<p class="text-slate-400 mt-2">Ministry of Industry and Information Technology Guidelines</p>
+</div>
+<div class="text-right hidden md:block">
+<span class="text-xs font-display text-primary/80 border border-primary/30 px-2 py-1 rounded bg-primary/5">STRATEGIC PILLARS</span>
+</div>
+</div>
+<!-- Blueprint Container -->
+<div class="rounded-2xl border border-border-dark bg-surface-dark/50 blueprint-grid p-6 relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background-dark/80 pointer-events-none"></div>
+<!-- Decorative corner markers -->
+<div class="absolute top-0 left-0 w-4 h-4 border-l-2 border-t-2 border-primary/50"></div>
+<div class="absolute top-0 right-0 w-4 h-4 border-r-2 border-t-2 border-primary/50"></div>
+<div class="absolute bottom-0 left-0 w-4 h-4 border-l-2 border-b-2 border-primary/50"></div>
+<div class="absolute bottom-0 right-0 w-4 h-4 border-r-2 border-b-2 border-primary/50"></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
+<!-- Card 1: Tech -->
+<div class="bg-background-dark/80 backdrop-blur-sm border border-border-dark p-6 rounded-xl hover:border-primary/50 transition-all hover:shadow-[0_0_20px_rgba(13,89,242,0.1)] group/card">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-4 group-hover/card:bg-primary group-hover/card:text-white transition-colors">
+<span class="material-symbols-outlined">memory</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">攻技术</h3>
+<p class="text-sm font-display text-primary mb-3">Technology Breakthrough</p>
+<p class="text-slate-400 text-sm leading-relaxed">突破关键技术瓶颈，强化核心零部件与算法创新，构建自主可控的技术体系。</p>
+</div>
+<!-- Card 2: Security -->
+<div class="bg-background-dark/80 backdrop-blur-sm border border-border-dark p-6 rounded-xl hover:border-primary/50 transition-all hover:shadow-[0_0_20px_rgba(13,89,242,0.1)] group/card">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-4 group-hover/card:bg-primary group-hover/card:text-white transition-colors">
+<span class="material-symbols-outlined">shield_lock</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">保安全</h3>
+<p class="text-sm font-display text-primary mb-3">Security &amp; Ethics</p>
+<p class="text-slate-400 text-sm leading-relaxed">建立伦理安全框架，确保技术可控与数据合规，防范人工智能潜在风险。</p>
+</div>
+<!-- Card 3: Ecosystem -->
+<div class="bg-background-dark/80 backdrop-blur-sm border border-border-dark p-6 rounded-xl hover:border-primary/50 transition-all hover:shadow-[0_0_20px_rgba(13,89,242,0.1)] group/card">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-4 group-hover/card:bg-primary group-hover/card:text-white transition-colors">
+<span class="material-symbols-outlined">hub</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">壮生态</h3>
+<p class="text-sm font-display text-primary mb-3">Ecosystem Growth</p>
+<p class="text-slate-400 text-sm leading-relaxed">培育优质企业梯队，构建开源开放的产业生态，促进产业链上下游协同发展。</p>
+</div>
+</div>
+<!-- Highlight: Hangzhou Legislation -->
+<div class="mt-6 bg-gradient-to-r from-primary/10 to-transparent border border-primary/20 rounded-xl p-6 relative z-10 flex flex-col md:flex-row items-center gap-6">
+<div class="p-3 bg-primary/20 rounded-full text-primary shrink-0">
+<span class="material-symbols-outlined text-3xl">gavel</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-3 mb-1">
+<h3 class="text-lg font-bold text-white">杭州立法先行示范</h3>
+<span class="px-2 py-0.5 text-[10px] font-bold uppercase bg-secondary text-background-dark rounded font-display">Pilot Zone</span>
+</div>
+<p class="text-slate-300 text-sm">全国首个具身智能产业立法与监管沙盒试点，探索包容审慎监管模式。</p>
+</div>
+<div class="hidden md:block">
+<span class="material-symbols-outlined text-slate-600 text-6xl opacity-20">balance</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Regional Policy Comparison -->
+<section class="py-12 px-6 bg-surface-dark/30 border-y border-border-dark">
+<div class="max-w-5xl mx-auto">
+<div class="mb-10 text-center">
+<h2 class="text-2xl md:text-3xl font-bold text-white mb-3">区域政策高地对比</h2>
+<p class="text-slate-400 font-display">Regional Strategic Comparison</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Beijing -->
+<div class="bg-background-dark border border-border-dark rounded-xl p-6 relative overflow-hidden group hover:border-blue-500/50 transition-all">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-white">location_city</span>
+</div>
+<div class="flex flex-col gap-4 relative z-10">
+<div class="flex items-center justify-between pb-4 border-b border-border-dark">
+<h3 class="text-xl font-bold text-white">北京 (亦庄)</h3>
+<span class="text-xs font-bold text-blue-400 bg-blue-400/10 px-2 py-1 rounded">政策先行</span>
+</div>
+<div class="font-display text-4xl font-bold text-white group-hover:text-primary transition-colors">
+                                1000万+
+                                <span class="block text-sm font-normal text-slate-400 mt-1">数据券支持</span>
+</div>
+<ul class="space-y-3 mt-2">
+<li class="flex items-start gap-3 text-sm text-slate-300">
+<span class="material-symbols-outlined text-primary text-lg shrink-0">check_circle</span>
+<span>具身智能10条措施</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-slate-300">
+<span class="material-symbols-outlined text-primary text-lg shrink-0">check_circle</span>
+<span>特设1000万数据券</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-slate-300">
+<span class="material-symbols-outlined text-primary text-lg shrink-0">check_circle</span>
+<span>打造机器人产业园</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Shenzhen -->
+<div class="bg-background-dark border border-border-dark rounded-xl p-6 relative overflow-hidden group hover:border-cyan-500/50 transition-all">
+<div class="absolute inset-0 bg-gradient-to-b from-cyan-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-white">rocket_launch</span>
+</div>
+<div class="flex flex-col gap-4 relative z-10">
+<div class="flex items-center justify-between pb-4 border-b border-border-dark">
+<h3 class="text-xl font-bold text-white">深圳</h3>
+<span class="text-xs font-bold text-cyan-400 bg-cyan-400/10 px-2 py-1 rounded">资金雄厚</span>
+</div>
+<div class="font-display text-4xl font-bold text-white group-hover:text-cyan-400 transition-colors">
+                                2027年
+                                <span class="block text-sm font-normal text-slate-400 mt-1">千亿级目标</span>
+</div>
+<ul class="space-y-3 mt-2">
+<li class="flex items-start gap-3 text-sm text-slate-300">
+<span class="material-symbols-outlined text-cyan-400 text-lg shrink-0">check_circle</span>
+<span>千亿级产业集群目标</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-slate-300">
+<span class="material-symbols-outlined text-cyan-400 text-lg shrink-0">check_circle</span>
+<span>设立20亿产业基金</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-slate-300">
+<span class="material-symbols-outlined text-cyan-400 text-lg shrink-0">check_circle</span>
+<span>强化应用场景落地</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Shanghai -->
+<div class="bg-background-dark border border-border-dark rounded-xl p-6 relative overflow-hidden group hover:border-indigo-500/50 transition-all">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-white">precision_manufacturing</span>
+</div>
+<div class="flex flex-col gap-4 relative z-10">
+<div class="flex items-center justify-between pb-4 border-b border-border-dark">
+<h3 class="text-xl font-bold text-white">上海</h3>
+<span class="text-xs font-bold text-indigo-400 bg-indigo-400/10 px-2 py-1 rounded">产业链全</span>
+</div>
+<div class="font-display text-4xl font-bold text-white group-hover:text-indigo-400 transition-colors">
+                                500亿
+                                <span class="block text-sm font-normal text-slate-400 mt-1">产业规模目标</span>
+</div>
+<ul class="space-y-3 mt-2">
+<li class="flex items-start gap-3 text-sm text-slate-300">
+<span class="material-symbols-outlined text-indigo-400 text-lg shrink-0">check_circle</span>
+<span>2025年500亿规模</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-slate-300">
+<span class="material-symbols-outlined text-indigo-400 text-lg shrink-0">check_circle</span>
+<span>全产业链金融支持</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-slate-300">
+<span class="material-symbols-outlined text-indigo-400 text-lg shrink-0">check_circle</span>
+<span>人形机器人制造业中心</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Talent & Academia -->
+<section class="py-16 px-6 relative">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary/5 via-transparent to-transparent opacity-50 pointer-events-none"></div>
+<div class="max-w-5xl mx-auto relative z-10">
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-2xl md:text-3xl font-bold text-white">
+                        产学研生态地图
+                        <span class="block text-sm font-normal text-slate-400 mt-1 font-display">Academic Ecosystem &amp; Talent Engine</span>
+</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- SJTU (Highlighted) -->
+<div class="bg-surface-dark border border-primary rounded-xl p-5 hover:bg-surface-dark/80 transition-colors relative group lg:col-span-2">
+<div class="absolute -top-3 -right-3">
+<span class="bg-primary text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-lg shadow-primary/20">Featured</span>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-lg bg-white p-1 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-black text-2xl">school</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-white">上海交通大学</h3>
+<p class="text-xs text-slate-400 font-display mb-2">Shanghai Jiao Tong University</p>
+<p class="text-sm text-primary font-medium">全球首个具身智能本科专业</p>
+<p class="text-xs text-slate-400 mt-1">璞跃中国、溥渊未来技术学院联合培养</p>
+</div>
+</div>
+</div>
+<!-- Tsinghua -->
+<div class="bg-surface-dark border border-border-dark rounded-xl p-5 hover:border-slate-500 transition-colors">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-lg bg-white/5 p-1 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-white text-2xl">account_balance</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-white">清华大学</h3>
+<p class="text-xs text-slate-400 font-display mb-2">Tsinghua University</p>
+<p class="text-xs text-slate-400">交叉信息研究院，具身智能实验室，多模态大模型研究前沿。</p>
+</div>
+</div>
+</div>
+<!-- Fudan -->
+<div class="bg-surface-dark border border-border-dark rounded-xl p-5 hover:border-slate-500 transition-colors">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-lg bg-white/5 p-1 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-white text-2xl">menu_book</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-white">复旦大学</h3>
+<p class="text-xs text-slate-400 font-display mb-2">Fudan University</p>
+<p class="text-xs text-slate-400">类脑智能科学与技术研究院，专注于脑机接口与智能感知。</p>
+</div>
+</div>
+</div>
+<!-- BUAA -->
+<div class="bg-surface-dark border border-border-dark rounded-xl p-5 hover:border-slate-500 transition-colors lg:col-span-1">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-lg bg-white/5 p-1 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-white text-2xl">flight_takeoff</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-white">北航</h3>
+<p class="text-xs text-slate-400 font-display mb-2">BUAA</p>
+<p class="text-xs text-slate-400">机器人研究所，国内最早从事机器人研究的单位之一。</p>
+</div>
+</div>
+</div>
+<!-- More -->
+<div class="bg-surface-dark/50 border border-border-dark border-dashed rounded-xl p-5 flex items-center justify-center hover:bg-surface-dark transition-colors cursor-pointer lg:col-span-3">
+<span class="text-slate-500 text-sm flex items-center gap-2">
+                             查看更多合作院校与实验室
+                             <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Chapter Navigation Footer -->
+<footer class="mt-auto border-t border-border-dark bg-background-dark/80 backdrop-blur-md sticky bottom-0 z-40">
+<div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center gap-4">
+<a class="group flex items-center gap-3 text-slate-400 hover:text-white transition-colors" href="#">
+<div class="w-10 h-10 rounded-full border border-border-dark flex items-center justify-center group-hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<div class="hidden sm:block">
+<p class="text-xs font-display uppercase tracking-wider opacity-60">Previous Chapter</p>
+<p class="text-sm font-bold">第五章：资本狂潮</p>
+</div>
+</a>
+<div class="h-8 w-px bg-border-dark hidden sm:block"></div>
+<a class="group flex items-center gap-3 text-slate-400 hover:text-primary transition-colors text-right" href="#">
+<div class="hidden sm:block">
+<p class="text-xs font-display uppercase tracking-wider opacity-60">Next Section</p>
+<p class="text-sm font-bold">结语与展望</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center shadow-lg shadow-primary/30 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</a>
+</div>
+</footer>
+</main>
+</body></html>

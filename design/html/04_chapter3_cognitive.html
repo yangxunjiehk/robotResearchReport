@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 2: Physical Foundation - Embodied Intelligence Research</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Noto+Sans+SC:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "primary-dark": "#0b4ecf",
+                        "accent-cyan": "#00e5ff",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#0a0e14", // Deeper dark for high contrast
+                        "surface-dark": "#111823",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Noto Sans SC", "sans-serif"],
+                    },
+                    backgroundImage: {
+                        'grid-pattern': "linear-gradient(to right, #1e293b 1px, transparent 1px), linear-gradient(to bottom, #1e293b 1px, transparent 1px)",
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Noto Sans SC", sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6, .font-display {
+            font-family: "Space Grotesk", sans-serif;
+        }
+        .glass-panel {
+            background: rgba(17, 24, 35, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-panel:hover {
+            border-color: rgba(13, 89, 242, 0.5);
+            box-shadow: 0 0 15px rgba(13, 89, 242, 0.2);
+        }
+        .neon-text {
+            text-shadow: 0 0 10px rgba(0, 229, 255, 0.5);
+        }
+        .tech-grid-bg {
+            background-size: 40px 40px;
+            mask-image: linear-gradient(to bottom, transparent, black 10%, black 90%, transparent);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col overflow-x-hidden selection:bg-primary selection:text-white">
+<!-- Ambient Background Effects -->
+<div class="fixed inset-0 z-0 pointer-events-none">
+<div class="absolute top-0 left-0 w-full h-[500px] bg-gradient-to-b from-primary/10 to-transparent"></div>
+<div class="absolute -top-40 -right-40 w-96 h-96 bg-primary/20 rounded-full blur-[100px]"></div>
+<div class="absolute top-1/2 -left-40 w-96 h-96 bg-accent-cyan/10 rounded-full blur-[120px]"></div>
+<div class="absolute inset-0 bg-grid-pattern opacity-[0.07] tech-grid-bg"></div>
+</div>
+<!-- Header -->
+<header class="sticky top-0 z-50 w-full glass-panel border-b border-[#282e39]">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<!-- Logo -->
+<div class="flex items-center gap-3">
+<div class="size-8 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 4L6 14V34L24 44L42 34V14L24 4Z" stroke="currentColor" stroke-linejoin="round" stroke-width="4"></path>
+<path d="M24 14V24" stroke="currentColor" stroke-linecap="round" stroke-width="4"></path>
+<path d="M24 24L32 20" stroke="currentColor" stroke-linecap="round" stroke-width="4"></path>
+<path d="M24 24L16 20" stroke="currentColor" stroke-linecap="round" stroke-width="4"></path>
+<circle cx="24" cy="24" fill="currentColor" r="4"></circle>
+</svg>
+</div>
+<span class="text-white text-lg font-bold tracking-tight">具身智能研究院</span>
+</div>
+<!-- Nav -->
+<nav class="hidden md:flex gap-8">
+<a class="text-sm font-medium text-slate-300 hover:text-white transition-colors" href="#">首页</a>
+<a class="text-sm font-medium text-white border-b-2 border-primary pb-1" href="#">报告目录</a>
+<a class="text-sm font-medium text-slate-300 hover:text-white transition-colors" href="#">关于我们</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-3">
+<button class="p-2 text-slate-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</button>
+<button class="hidden sm:flex items-center gap-2 bg-primary/20 hover:bg-primary/30 border border-primary/50 text-primary-300 px-4 py-1.5 rounded-full text-sm font-medium transition-all">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>下载PDF</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="relative z-10 flex-grow py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full">
+<!-- Hero Section -->
+<div class="flex flex-col lg:flex-row gap-12 items-start justify-between mb-16">
+<div class="max-w-2xl">
+<div class="flex items-center gap-2 mb-4">
+<span class="px-2 py-1 rounded bg-primary/20 text-primary text-xs font-bold uppercase tracking-wider">Chapter 02</span>
+<span class="h-px w-12 bg-primary/50"></span>
+</div>
+<h1 class="text-5xl md:text-6xl font-black text-white leading-tight mb-4 tracking-tight">
+                    物理基座 <span class="block text-2xl md:text-3xl font-medium text-slate-400 mt-2">Physical Foundation</span>
+</h1>
+<p class="text-xl text-slate-300 font-light leading-relaxed max-w-xl">
+                    核心硬件供应链的自主可控与技术突围。从感知到执行，深度解析具身智能机器人的物理构建模块。
+                </p>
+</div>
+<!-- Highlight Stat Box HUD Style -->
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-accent-cyan rounded-lg blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+<div class="relative glass-panel rounded-lg p-6 min-w-[280px] border border-primary/30">
+<div class="flex items-start justify-between mb-2">
+<span class="text-slate-400 text-sm font-medium uppercase tracking-wider">核心零部件国产化率</span>
+<span class="material-symbols-outlined text-accent-cyan">trending_up</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="text-6xl font-display font-bold text-white neon-text">75%</span>
+</div>
+<div class="mt-4 flex items-center gap-2 text-sm">
+<span class="text-[#0bda5e] font-bold bg-[#0bda5e]/10 px-2 py-0.5 rounded">+15% YoY</span>
+<span class="text-slate-500">2024 Q3 Data</span>
+</div>
+<!-- Decorative HUD elements -->
+<div class="absolute top-0 left-0 w-2 h-2 border-t border-l border-primary"></div>
+<div class="absolute top-0 right-0 w-2 h-2 border-t border-r border-primary"></div>
+<div class="absolute bottom-0 left-0 w-2 h-2 border-b border-l border-primary"></div>
+<div class="absolute bottom-0 right-0 w-2 h-2 border-b border-r border-primary"></div>
+</div>
+</div>
+</div>
+<!-- Section Title: Core Components -->
+<div class="flex items-center gap-4 mb-8">
+<h2 class="text-2xl font-bold text-white">核心硬件全景 <span class="text-slate-500 text-lg font-normal">Core Hardware Landscape</span></h2>
+<div class="h-px flex-grow bg-gradient-to-r from-slate-700 to-transparent"></div>
+</div>
+<!-- 2x3 Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+<!-- Card 1: Precision Reducer -->
+<div class="glass-panel p-6 rounded-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-white">settings_suggest</span>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<div class="p-2 rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">settings</span>
+</div>
+<h3 class="text-xl font-bold text-white">精密减速器</h3>
+</div>
+<p class="text-accent-cyan text-sm mb-4 font-mono">/// 机器人"关节软骨"</p>
+<div class="space-y-3">
+<div class="flex justify-between items-center text-sm border-b border-slate-700 pb-2">
+<span class="text-slate-400">关键指标</span>
+<span class="text-white font-display">传动效率 &gt; 95%</span>
+</div>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-300">绿的谐波</span>
+<span class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-300">中大力德</span>
+<span class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-300">双环传动</span>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-dashed border-slate-700 flex justify-between items-center">
+<span class="text-xs text-slate-500">订单增长</span>
+<span class="text-accent-cyan font-bold text-sm">+200%</span>
+</div>
+</div>
+<!-- Card 2: Servo Motor -->
+<div class="glass-panel p-6 rounded-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-white">electric_bolt</span>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<div class="p-2 rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<h3 class="text-xl font-bold text-white">伺服电机</h3>
+</div>
+<p class="text-accent-cyan text-sm mb-4 font-mono">/// 动力"肌肉系统"</p>
+<div class="space-y-3">
+<div class="flex justify-between items-center text-sm border-b border-slate-700 pb-2">
+<span class="text-slate-400">功率密度</span>
+<span class="text-white font-display">2.5kW/kg</span>
+</div>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-300">汇川技术</span>
+<span class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-300">禾川科技</span>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-dashed border-slate-700 flex justify-between items-center">
+<span class="text-xs text-slate-500">出货量</span>
+<span class="text-accent-cyan font-bold text-sm">+145%</span>
+</div>
+</div>
+<!-- Card 3: Sensors -->
+<div class="glass-panel p-6 rounded-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-white">sensors</span>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<div class="p-2 rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">radar</span>
+</div>
+<h3 class="text-xl font-bold text-white">传感器</h3>
+</div>
+<p class="text-accent-cyan text-sm mb-4 font-mono">/// 具身"五官感知"</p>
+<div class="space-y-3">
+<div class="flex justify-between items-center text-sm border-b border-slate-700 pb-2">
+<span class="text-slate-400">视觉/力觉</span>
+<span class="text-white font-display">6D Force/Torque</span>
+</div>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-300">柯力传感</span>
+<span class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-300">奥比中光</span>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-dashed border-slate-700 flex justify-between items-center">
+<span class="text-xs text-slate-500">研发投入</span>
+<span class="text-accent-cyan font-bold text-sm">+80%</span>
+</div>
+</div>
+<!-- Card 4: Controller -->
+<div class="glass-panel p-6 rounded-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-white">memory</span>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<div class="p-2 rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">developer_board</span>
+</div>
+<h3 class="text-xl font-bold text-white">运动控制器</h3>
+</div>
+<p class="text-accent-cyan text-sm mb-4 font-mono">/// 运动"小脑"</p>
+<div class="space-y-3">
+<div class="flex justify-between items-center text-sm border-b border-slate-700 pb-2">
+<span class="text-slate-400">响应速度</span>
+<span class="text-white font-display">&lt; 1ms</span>
+</div>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-300">埃斯顿</span>
+<span class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-300">固高科技</span>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-dashed border-slate-700 flex justify-between items-center">
+<span class="text-xs text-slate-500">市场份额</span>
+<span class="text-accent-cyan font-bold text-sm">32%</span>
+</div>
+</div>
+<!-- Card 5: End Effector -->
+<div class="glass-panel p-6 rounded-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-white">back_hand</span>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<div class="p-2 rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">front_hand</span>
+</div>
+<h3 class="text-xl font-bold text-white">末端执行器</h3>
+</div>
+<p class="text-accent-cyan text-sm mb-4 font-mono">/// 灵巧"机械手"</p>
+<div class="space-y-3">
+<div class="flex justify-between items-center text-sm border-b border-slate-700 pb-2">
+<span class="text-slate-400">自由度 (DoF)</span>
+<span class="text-white font-display">12 DoF</span>
+</div>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-300">因时机器人</span>
+<span class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-300">大寰机器人</span>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-dashed border-slate-700 flex justify-between items-center">
+<span class="text-xs text-slate-500">技术迭代</span>
+<span class="text-accent-cyan font-bold text-sm">Gen 4.0</span>
+</div>
+</div>
+<!-- Card 6: Body Structure -->
+<div class="glass-panel p-6 rounded-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-white">accessibility_new</span>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<div class="p-2 rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">skeleton</span>
+</div>
+<h3 class="text-xl font-bold text-white">机身结构</h3>
+</div>
+<p class="text-accent-cyan text-sm mb-4 font-mono">/// 仿生"骨骼"</p>
+<div class="space-y-3">
+<div class="flex justify-between items-center text-sm border-b border-slate-700 pb-2">
+<span class="text-slate-400">材料</span>
+<span class="text-white font-display">PEEK / 碳纤维</span>
+</div>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-300">中复神鹰</span>
+<span class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-300">光威复材</span>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-dashed border-slate-700 flex justify-between items-center">
+<span class="text-xs text-slate-500">轻量化</span>
+<span class="text-accent-cyan font-bold text-sm">-30%</span>
+</div>
+</div>
+</div>
+<!-- AI Chip Feature Section -->
+<div class="glass-panel rounded-2xl p-8 mb-8 border border-slate-800 relative overflow-hidden">
+<!-- Background blueprint graphic -->
+<div class="absolute right-0 top-0 h-full w-1/3 opacity-5 pointer-events-none" style="background-image: radial-gradient(circle, #fff 1px, transparent 1px); background-size: 20px 20px;"></div>
+<div class="flex flex-col md:flex-row gap-8 items-start md:items-center">
+<div class="w-full md:w-1/4">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-accent-cyan text-3xl">psychology</span>
+<h3 class="text-2xl font-bold text-white">算力大脑</h3>
+</div>
+<p class="text-slate-400 text-sm">AI芯片 / 边缘计算 / 高性能GPU</p>
+<div class="mt-4 inline-flex items-center gap-1 text-xs text-primary font-mono border border-primary/30 rounded px-2 py-1">
+<span>VALUATION MAP</span>
+<span class="material-symbols-outlined text-[14px]">bar_chart</span>
+</div>
+</div>
+<div class="w-full md:w-3/4 grid grid-cols-1 sm:grid-cols-3 gap-4">
+<!-- Chip Company 1 -->
+<div class="bg-surface-dark/50 border border-slate-700 rounded-lg p-4 relative group hover:border-primary/50 transition-colors">
+<div class="flex justify-between items-start mb-3">
+<span class="text-white font-bold">寒武纪</span>
+<span class="text-xs text-slate-500">Cambricon</span>
+</div>
+<div class="w-full bg-slate-800 h-1.5 rounded-full mb-2 overflow-hidden">
+<div class="bg-primary h-full rounded-full w-[90%]"></div>
+</div>
+<p class="text-xl font-display font-bold text-white">¥6300亿 <span class="text-xs text-slate-500 font-normal">Est. Valuation</span></p>
+</div>
+<!-- Chip Company 2 -->
+<div class="bg-surface-dark/50 border border-slate-700 rounded-lg p-4 relative group hover:border-primary/50 transition-colors">
+<div class="flex justify-between items-start mb-3">
+<span class="text-white font-bold">摩尔线程</span>
+<span class="text-xs text-slate-500">Moore Threads</span>
+</div>
+<div class="w-full bg-slate-800 h-1.5 rounded-full mb-2 overflow-hidden">
+<div class="bg-primary/80 h-full rounded-full w-[45%]"></div>
+</div>
+<p class="text-xl font-display font-bold text-white">¥3100亿 <span class="text-xs text-slate-500 font-normal">Est. Valuation</span></p>
+</div>
+<!-- Chip Company 3 -->
+<div class="bg-surface-dark/50 border border-slate-700 rounded-lg p-4 relative group hover:border-primary/50 transition-colors">
+<div class="flex justify-between items-start mb-3">
+<span class="text-white font-bold">沐曦</span>
+<span class="text-xs text-slate-500">MetaX</span>
+</div>
+<div class="w-full bg-slate-800 h-1.5 rounded-full mb-2 overflow-hidden">
+<div class="bg-primary/60 h-full rounded-full w-[35%]"></div>
+</div>
+<p class="text-xl font-display font-bold text-white">¥2500亿 <span class="text-xs text-slate-500 font-normal">Est. Valuation</span></p>
+</div>
+</div>
+</div>
+</div>
+<!-- Energy & Battery Section -->
+<div class="glass-panel rounded-2xl p-8 border border-slate-800 relative overflow-hidden">
+<div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-accent-cyan to-transparent opacity-50"></div>
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-1/3 flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-400 text-3xl">battery_charging_full</span>
+<h3 class="text-2xl font-bold text-white">能源与电池</h3>
+</div>
+<p class="text-slate-400 text-sm">高能量密度半固态电池技术突破，为具身智能提供持久动力心脏。</p>
+</div>
+<div class="w-full md:w-2/3 flex flex-col sm:flex-row gap-6">
+<!-- Tech Spec Highlight -->
+<div class="flex-1 bg-gradient-to-br from-surface-dark to-slate-900 border border-slate-700 p-5 rounded-xl flex items-center gap-4">
+<div class="h-12 w-12 rounded-full border-2 border-accent-cyan/30 flex items-center justify-center text-accent-cyan">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<div>
+<p class="text-slate-400 text-xs uppercase tracking-wider">Energy Density</p>
+<p class="text-2xl font-display font-bold text-white">500 Wh/kg</p>
+<p class="text-xs text-slate-500">Semi-solid State Tech</p>
+</div>
+</div>
+<!-- Key Players List -->
+<div class="flex-1 flex flex-col justify-center gap-3 border-l border-slate-800 pl-0 sm:pl-6">
+<div class="flex items-center justify-between group cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-green-500"></div>
+<span class="text-white font-medium">欣旺达</span>
+</div>
+<span class="material-symbols-outlined text-slate-600 group-hover:text-white text-sm transition-colors">arrow_outward</span>
+</div>
+<div class="flex items-center justify-between group cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-slate-600"></div>
+<span class="text-white font-medium">鹿山新材</span>
+</div>
+<span class="material-symbols-outlined text-slate-600 group-hover:text-white text-sm transition-colors">arrow_outward</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Navigation -->
+<footer class="mt-12 border-t border-slate-800 bg-background-dark/80 backdrop-blur-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+<a class="group flex items-center gap-4 text-slate-400 hover:text-white transition-colors" href="#">
+<div class="p-3 rounded-full border border-slate-700 group-hover:border-primary group-hover:bg-primary/10 transition-all">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<div class="text-right md:text-left">
+<p class="text-xs uppercase tracking-wider text-slate-500">Previous</p>
+<p class="font-medium">Chapter 1: 具身智能定义</p>
+</div>
+</a>
+<div class="text-slate-600 text-sm font-mono text-center">
+                    © 2024 Embodied AI Research Institute. All rights reserved.
+                </div>
+<a class="group flex items-center gap-4 text-slate-400 hover:text-white transition-colors flex-row-reverse md:flex-row" href="#">
+<div class="text-left md:text-right">
+<p class="text-xs uppercase tracking-wider text-slate-500">Next</p>
+<p class="font-medium">Chapter 3: 算法与大脑</p>
+</div>
+<div class="p-3 rounded-full border border-slate-700 group-hover:border-primary group-hover:bg-primary/10 transition-all">
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</a>
+</div>
+</div>
+</footer>
+</body></html>

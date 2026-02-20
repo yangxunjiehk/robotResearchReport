@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chapter 4: Value Verification - Embodied Intelligence Report</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Noto+Sans+SC:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d0df2",
+                        "primary-light": "#4c4cff",
+                        "background-light": "#f5f5f8",
+                        "background-dark": "#101022",
+                        "surface-dark": "#1b1b2e",
+                        "accent-cyan": "#00f0ff",
+                        "accent-purple": "#bc13fe",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Noto Sans SC", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                    backgroundImage: {
+                        'grid-pattern': "linear-gradient(to right, #282839 1px, transparent 1px), linear-gradient(to bottom, #282839 1px, transparent 1px)",
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #101022; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #282839; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3b3b54; 
+        }
+
+        /* Glassmorphism utility */
+        .glass-panel {
+            background: rgba(27, 27, 46, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .glass-panel:hover {
+            border-color: rgba(13, 13, 242, 0.4);
+            box-shadow: 0 0 20px rgba(13, 13, 242, 0.15);
+        }
+
+        /* Glowing text effect */
+        .text-glow {
+            text-shadow: 0 0 10px rgba(13, 13, 242, 0.5);
+        }
+
+        /* Grid background animation */
+        .bg-grid {
+            background-size: 40px 40px;
+            mask-image: linear-gradient(to bottom, transparent, black, transparent);
+            -webkit-mask-image: linear-gradient(to bottom, transparent 5%, black 40%, black 70%, transparent 95%);
+        }
+    </style>
+</head>
+<body class="bg-background-dark text-slate-100 font-body antialiased overflow-x-hidden">
+<!-- Decorative Background Grid -->
+<div class="fixed inset-0 z-0 pointer-events-none opacity-20 bg-grid-pattern bg-grid"></div>
+<!-- Ambient Glows -->
+<div class="fixed top-0 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-[128px] pointer-events-none z-0"></div>
+<div class="fixed bottom-0 right-1/4 w-96 h-96 bg-accent-purple/10 rounded-full blur-[128px] pointer-events-none z-0"></div>
+<div class="relative flex min-h-screen w-full flex-col z-10">
+<!-- Navbar -->
+<header class="sticky top-0 z-50 glass-panel border-b-0 border-b-[#282839]">
+<div class="layout-container flex h-full grow flex-col max-w-[1440px] mx-auto">
+<div class="flex items-center justify-between px-6 py-4 lg:px-10">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-white">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined text-[32px]">hub</span>
+</div>
+<h2 class="text-white text-lg font-display font-bold leading-tight tracking-wide">具身智能研究院</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8 ml-4">
+<a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="#">首页</a>
+<a class="text-white text-sm font-medium transition-colors relative after:content-[''] after:absolute after:-bottom-6 after:left-0 after:w-full after:h-0.5 after:bg-primary" href="#">研究报告</a>
+<a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="#">关于我们</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex items-center justify-center size-10 rounded-full hover:bg-white/5 transition-colors text-slate-300">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 bg-primary hover:bg-primary-light text-white text-sm font-bold rounded-lg transition-all shadow-[0_0_15px_rgba(13,13,242,0.4)]">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span class="truncate">下载报告</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 layout-container flex flex-col items-center py-10 px-4 md:px-8 lg:px-16 w-full max-w-[1440px] mx-auto">
+<!-- Hero Section -->
+<div class="w-full mb-16 relative">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-8 border-l-4 border-primary pl-6">
+<div class="flex flex-col gap-2">
+<span class="text-primary font-display font-bold tracking-widest text-sm uppercase mb-1">Chapter 04</span>
+<h1 class="text-5xl md:text-7xl font-display font-bold text-white tracking-tight leading-none">
+                            价值验证
+                        </h1>
+<p class="text-slate-400 text-lg md:text-xl max-w-2xl mt-2 font-light">
+                            多形态协同与千行百业的深度渗透
+                        </p>
+</div>
+<!-- Data Badge -->
+<div class="glass-panel p-6 rounded-xl flex flex-col min-w-[280px] border-l-4 border-l-accent-cyan relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-2 opacity-20 group-hover:opacity-40 transition-opacity">
+<span class="material-symbols-outlined text-4xl text-accent-cyan">analytics</span>
+</div>
+<span class="text-slate-400 text-sm font-medium mb-1">中大型项目采用多形态协同</span>
+<div class="flex items-baseline gap-2">
+<span class="text-4xl font-display font-bold text-white text-glow">60%</span>
+<span class="text-accent-cyan text-sm font-bold flex items-center">
+<span class="material-symbols-outlined text-sm mr-0.5">trending_up</span>
+                                +15% YoY
+                            </span>
+</div>
+<div class="w-full bg-slate-700/50 h-1 mt-3 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-primary to-accent-cyan h-full w-[60%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Central Visualization Area -->
+<div class="w-full grid lg:grid-cols-12 gap-8 mb-16">
+<!-- Left: Diagram (The Brain) -->
+<div class="lg:col-span-7 relative h-[500px] glass-panel rounded-2xl p-8 flex items-center justify-center overflow-hidden">
+<!-- Background Elements -->
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(13,13,242,0.15)_0%,rgba(0,0,0,0)_70%)]"></div>
+<!-- Diagram Container -->
+<div class="relative w-full h-full max-w-lg mx-auto">
+<!-- Center Core: Cloud Brain -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center z-20 group cursor-pointer">
+<div class="relative flex items-center justify-center size-24 rounded-full bg-slate-900 border border-primary shadow-[0_0_30px_rgba(13,13,242,0.5)] z-10 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-4xl text-white animate-pulse">cloud_sync</span>
+<!-- Rings -->
+<div class="absolute inset-0 border border-primary/30 rounded-full scale-125 animate-[spin_10s_linear_infinite]"></div>
+<div class="absolute inset-0 border border-dashed border-accent-cyan/30 rounded-full scale-150 animate-[spin_15s_linear_infinite_reverse]"></div>
+</div>
+<span class="mt-8 font-display font-bold text-white text-sm bg-black/50 px-3 py-1 rounded-full border border-white/10 backdrop-blur-md">云端调度大脑</span>
+</div>
+<!-- Connector Lines (SVG) -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none z-0" preserveaspectratio="none" viewbox="0 0 100 100">
+<defs>
+<lineargradient id="grad1" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" style="stop-color:#0d0df2;stop-opacity:0"></stop>
+<stop offset="50%" style="stop-color:#00f0ff;stop-opacity:1"></stop>
+<stop offset="100%" style="stop-color:#0d0df2;stop-opacity:0"></stop>
+</lineargradient>
+</defs>
+<!-- Top Left Line -->
+<line class="opacity-50" stroke="url(#grad1)" stroke-dasharray="2" stroke-width="0.5" x1="50" x2="20" y1="50" y2="20"></line>
+<!-- Top Right Line -->
+<line class="opacity-50" stroke="url(#grad1)" stroke-dasharray="2" stroke-width="0.5" x1="50" x2="80" y1="50" y2="20"></line>
+<!-- Bottom Left Line -->
+<line class="opacity-50" stroke="url(#grad1)" stroke-dasharray="2" stroke-width="0.5" x1="50" x2="20" y1="50" y2="80"></line>
+<!-- Bottom Right Line -->
+<line class="opacity-50" stroke="url(#grad1)" stroke-dasharray="2" stroke-width="0.5" x1="50" x2="80" y1="50" y2="80"></line>
+</svg>
+<!-- Node: Wheel-legged (Top Left) -->
+<div class="absolute top-[10%] left-[10%] flex flex-col items-center">
+<div class="size-14 rounded-xl bg-surface-dark border border-slate-700 flex items-center justify-center hover:border-accent-cyan hover:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all">
+<span class="material-symbols-outlined text-slate-300">directions_run</span>
+</div>
+<span class="mt-2 text-xs text-slate-400 font-medium">轮式人形</span>
+</div>
+<!-- Node: Industrial Arm (Top Right) -->
+<div class="absolute top-[10%] right-[10%] flex flex-col items-center">
+<div class="size-14 rounded-xl bg-surface-dark border border-slate-700 flex items-center justify-center hover:border-accent-cyan hover:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all">
+<span class="material-symbols-outlined text-slate-300">precision_manufacturing</span>
+</div>
+<span class="mt-2 text-xs text-slate-400 font-medium">工业机械臂</span>
+</div>
+<!-- Node: AGV (Bottom Left) -->
+<div class="absolute bottom-[10%] left-[10%] flex flex-col items-center">
+<div class="size-14 rounded-xl bg-surface-dark border border-slate-700 flex items-center justify-center hover:border-accent-cyan hover:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all">
+<span class="material-symbols-outlined text-slate-300">local_shipping</span>
+</div>
+<span class="mt-2 text-xs text-slate-400 font-medium">重载搬运 (AGV)</span>
+</div>
+<!-- Node: Quadruped (Bottom Right) -->
+<div class="absolute bottom-[10%] right-[10%] flex flex-col items-center">
+<div class="size-14 rounded-xl bg-surface-dark border border-slate-700 flex items-center justify-center hover:border-accent-cyan hover:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all">
+<span class="material-symbols-outlined text-slate-300">pets</span>
+</div>
+<span class="mt-2 text-xs text-slate-400 font-medium">四足机器人</span>
+</div>
+</div>
+<!-- Caption -->
+<div class="absolute bottom-4 left-4">
+<p class="text-xs text-slate-500 font-mono">FIG 4.1: MULTI-AGENT SYSTEM ARCHITECTURE</p>
+</div>
+</div>
+<!-- Right: Key Insight Text -->
+<div class="lg:col-span-5 flex flex-col justify-center gap-6">
+<div class="glass-panel p-6 rounded-xl border-l-2 border-primary">
+<h3 class="text-xl font-bold text-white mb-2 font-display">协同效应核心价值</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+                            通过云端大脑统一调度，实现了异构机器人之间的任务无缝流转。不仅仅是单一工种的替代，而是整个工作流的智能化重构。
+                        </p>
+</div>
+<div class="glass-panel p-6 rounded-xl border-l-2 border-accent-purple">
+<h3 class="text-xl font-bold text-white mb-2 font-display">效率提升数据</h3>
+<div class="grid grid-cols-2 gap-4 mt-2">
+<div>
+<p class="text-xs text-slate-500 uppercase">任务完成率</p>
+<p class="text-2xl font-bold text-accent-purple font-display">99.8%</p>
+</div>
+<div>
+<p class="text-xs text-slate-500 uppercase">响应延迟</p>
+<p class="text-2xl font-bold text-white font-display">&lt; 15ms</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Application Scenarios Section -->
+<div class="w-full flex flex-col gap-8">
+<div class="flex items-center gap-4">
+<span class="h-px bg-slate-700 flex-1"></span>
+<h2 class="text-2xl md:text-3xl font-bold font-display text-white">应用场景深度解析</h2>
+<span class="h-px bg-slate-700 flex-1"></span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Scenario Card 1: Industrial -->
+<article class="glass-panel rounded-2xl overflow-hidden group hover:-translate-y-1 transition-transform duration-300">
+<div class="h-48 w-full bg-slate-800 relative overflow-hidden" data-alt="Futuristic industrial factory floor with robot arms and automated vehicles working in harmony, dark blue lighting">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dark to-transparent z-10"></div>
+<div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1565514020128-2c268805f87b?q=80&amp;w=2070&amp;auto=format&amp;fit=crop')] bg-cover bg-center opacity-60 mix-blend-overlay group-hover:scale-105 transition-transform duration-700"></div>
+<div class="absolute top-4 left-4 z-20 bg-primary/90 text-white text-xs font-bold px-2 py-1 rounded uppercase tracking-wider">Industrial</div>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex items-center gap-3 text-primary-light">
+<span class="material-symbols-outlined">factory</span>
+<h3 class="text-lg font-bold text-white font-display">工业智造与仓储物流</h3>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed">
+                                华为盘古大模型与拓斯达（Topstar）联合方案落地，实现了<span class="text-white font-medium">空地一体化巡检</span>与柔性生产线调度。通过视觉大模型，AGV与机械臂的协同精度提升至毫米级。
+                            </p>
+<div class="mt-auto pt-4 border-t border-slate-700/50 flex flex-wrap gap-2">
+<span class="text-[10px] bg-slate-800 text-slate-400 px-2 py-1 rounded border border-slate-700">Huawei Pangu</span>
+<span class="text-[10px] bg-slate-800 text-slate-400 px-2 py-1 rounded border border-slate-700">Topstar</span>
+</div>
+</div>
+</article>
+<!-- Scenario Card 2: Commercial -->
+<article class="glass-panel rounded-2xl overflow-hidden group hover:-translate-y-1 transition-transform duration-300">
+<div class="h-48 w-full bg-slate-800 relative overflow-hidden" data-alt="Modern retail store interior with service robots assisting customers, clean and high-tech atmosphere">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dark to-transparent z-10"></div>
+<div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1620121692029-d088224ddc74?q=80&amp;w=2064&amp;auto=format&amp;fit=crop')] bg-cover bg-center opacity-60 mix-blend-overlay group-hover:scale-105 transition-transform duration-700"></div>
+<div class="absolute top-4 left-4 z-20 bg-accent-cyan/90 text-black text-xs font-bold px-2 py-1 rounded uppercase tracking-wider">Commercial</div>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex items-center gap-3 text-accent-cyan">
+<span class="material-symbols-outlined">storefront</span>
+<h3 class="text-lg font-bold text-white font-display">商用服务与零售</h3>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed">
+                                擎朗智能（Keenon）基于位置的协作网络覆盖 <span class="text-white font-medium">XMAN-R1, T系列</span> 等多款机型。Astribot 推出 <span class="text-white font-medium">Robot MART</span> 无人零售终端，重塑24小时即时零售体验。
+                            </p>
+<div class="mt-auto pt-4 border-t border-slate-700/50 flex flex-wrap gap-2">
+<span class="text-[10px] bg-slate-800 text-slate-400 px-2 py-1 rounded border border-slate-700">Keenon</span>
+<span class="text-[10px] bg-slate-800 text-slate-400 px-2 py-1 rounded border border-slate-700">Astribot</span>
+</div>
+</div>
+</article>
+<!-- Scenario Card 3: Medical -->
+<article class="glass-panel rounded-2xl overflow-hidden group hover:-translate-y-1 transition-transform duration-300">
+<div class="h-48 w-full bg-slate-800 relative overflow-hidden" data-alt="Futuristic medical facility with rehabilitation robots and healthcare technology">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dark to-transparent z-10"></div>
+<div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&amp;w=2070&amp;auto=format&amp;fit=crop')] bg-cover bg-center opacity-60 mix-blend-overlay group-hover:scale-105 transition-transform duration-700"></div>
+<div class="absolute top-4 left-4 z-20 bg-accent-purple/90 text-white text-xs font-bold px-2 py-1 rounded uppercase tracking-wider">Healthcare</div>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex items-center gap-3 text-accent-purple">
+<span class="material-symbols-outlined">medical_services</span>
+<h3 class="text-lg font-bold text-white font-display">医疗康养与教育陪伴</h3>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed">
+                                傅利叶智能 <span class="text-white font-medium">GR-3 康复机器人</span> 已在多家三甲医院落地。优必选（UBTECH）签署2.64亿元教育项目，瞄准千亿级教育陪伴市场蓝海。
+                            </p>
+<div class="mt-auto pt-4 border-t border-slate-700/50 flex flex-wrap gap-2">
+<span class="text-[10px] bg-slate-800 text-slate-400 px-2 py-1 rounded border border-slate-700">Fourier</span>
+<span class="text-[10px] bg-slate-800 text-slate-400 px-2 py-1 rounded border border-slate-700">UBTECH</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+<!-- Navigation Footer -->
+<div class="w-full mt-20 grid grid-cols-2 gap-4 border-t border-slate-800 pt-8">
+<a class="group flex items-center justify-start gap-4 p-4 rounded-xl hover:bg-white/5 transition-colors text-left" href="#">
+<div class="size-10 rounded-full bg-slate-800 flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors text-slate-400">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<div>
+<p class="text-xs text-slate-500 uppercase font-medium">Previous</p>
+<h4 class="text-slate-200 font-bold font-display group-hover:text-primary transition-colors">第三章：核心技术突破</h4>
+</div>
+</a>
+<a class="group flex items-center justify-end gap-4 p-4 rounded-xl hover:bg-white/5 transition-colors text-right" href="#">
+<div>
+<p class="text-xs text-slate-500 uppercase font-medium">Next</p>
+<h4 class="text-slate-200 font-bold font-display group-hover:text-primary transition-colors">第五章：未来展望与挑战</h4>
+</div>
+<div class="size-10 rounded-full bg-slate-800 flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors text-slate-400">
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</a>
+</div>
+</main>
+</div>
+</body></html>
