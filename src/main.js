@@ -1,4 +1,4 @@
-import { populateNav, initMobileMenu } from './components/nav.js';
+import { createMobileMenu, initMobileMenu } from './components/nav.js';
 import { createFooter } from './components/footer.js';
 
 // Initialize shared components
@@ -6,46 +6,46 @@ function initApp() {
   const app = document.getElementById('app');
   if (!app) return;
 
-  // Get the page content (everything inside #page-content)
-  const pageContent = document.getElementById('page-content');
-
-  // Populate the static header with nav content (header already in HTML)
-  populateNav();
+  // Create mobile menu (hidden by default, no visual flash)
+  createMobileMenu();
 
   // Append footer at end
   app.appendChild(createFooter());
 
-  // Init mobile menu
+  // Init mobile menu event listeners
   initMobileMenu();
 
-  // Init scroll animations
+  // Init scroll animations (only for elements below the fold)
   initScrollAnimations();
-
-  // Add page-content animation class
-  if (pageContent) {
-    pageContent.classList.add('page-content');
-  }
 }
 
 // Intersection Observer for scroll-triggered animations
+// Only animates elements that are NOT already visible in the initial viewport
 function initScrollAnimations() {
-  const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -50px 0px'
-  };
+  const viewportHeight = window.innerHeight;
 
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         entry.target.classList.add('visible');
         entry.target.style.animationPlayState = 'running';
+        observer.unobserve(entry.target);
       }
     });
-  }, observerOptions);
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
 
   document.querySelectorAll('.animate-fade-in-up').forEach(el => {
-    el.style.animationPlayState = 'paused';
-    observer.observe(el);
+    const rect = el.getBoundingClientRect();
+    if (rect.top < viewportHeight) {
+      // Element is already in viewport - show immediately, no animation
+      el.classList.add('visible');
+      el.style.opacity = '1';
+      el.style.animation = 'none';
+    } else {
+      // Element is below the fold - enable scroll animation
+      el.style.animationPlayState = 'paused';
+      observer.observe(el);
+    }
   });
 }
 

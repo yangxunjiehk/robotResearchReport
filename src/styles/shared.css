@@ -209,7 +209,4 @@ h1, h2, h3, h4, h5, h6, .font-display {
   transform: translateX(0);
 }
 
-/* Page transition */
-.page-content {
-  animation: fadeInUp 0.4s ease-out;
-}
+/* Page transition - removed to prevent content flash on navigation */
