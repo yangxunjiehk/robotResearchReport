@@ -369,7 +369,8 @@
             </h3>
             <button class="text-xs text-primary hover:text-accent transition-colors">View All</button>
           </div>
-          <div class="overflow-x-auto">
+          <!-- Desktop Table -->
+          <div class="hidden md:block overflow-x-auto">
             <table class="w-full text-left border-collapse">
               <thead>
                 <tr class="text-xs text-slate-400 border-b border-white/10">
@@ -427,6 +428,85 @@
                 </tr>
               </tbody>
             </table>
+          </div>
+          <!-- Mobile Cards -->
+          <div class="md:hidden flex flex-col gap-3">
+            <!-- Cambricon -->
+            <div class="glass-card rounded-xl p-4 border border-yellow-500/20 relative overflow-hidden">
+              <div class="absolute top-0 left-0 w-1 h-full bg-yellow-500"></div>
+              <div class="flex items-center justify-between mb-2">
+                <div class="flex items-center gap-3">
+                  <span class="text-yellow-500 font-bold text-lg">#1</span>
+                  <div class="w-8 h-8 rounded bg-slate-700 flex items-center justify-center text-xs font-bold text-white">C</div>
+                  <span class="text-white font-bold">Cambricon</span>
+                </div>
+                <span class="text-green-400 text-xs font-medium px-2 py-0.5 bg-green-400/10 rounded">Public</span>
+              </div>
+              <div class="flex items-center justify-between pl-14">
+                <span class="text-xs text-slate-500 uppercase tracking-wider">Valuation</span>
+                <span class="text-white font-display font-bold">¥185B</span>
+              </div>
+            </div>
+            <!-- Moore Threads -->
+            <div class="glass-card rounded-xl p-4 border border-white/10">
+              <div class="flex items-center justify-between mb-2">
+                <div class="flex items-center gap-3">
+                  <span class="text-slate-400 font-bold text-lg">#2</span>
+                  <div class="w-8 h-8 rounded bg-slate-700 flex items-center justify-center text-xs font-bold text-white">M</div>
+                  <span class="text-white font-bold">Moore Threads</span>
+                </div>
+                <span class="text-accent text-xs font-medium px-2 py-0.5 bg-accent/10 rounded">Unicorn</span>
+              </div>
+              <div class="flex items-center justify-between pl-14">
+                <span class="text-xs text-slate-500 uppercase tracking-wider">Valuation</span>
+                <span class="text-white font-display font-bold">¥26B</span>
+              </div>
+            </div>
+            <!-- Unitree -->
+            <div class="glass-card rounded-xl p-4 border border-white/10">
+              <div class="flex items-center justify-between mb-2">
+                <div class="flex items-center gap-3">
+                  <span class="text-slate-400 font-bold text-lg">#3</span>
+                  <div class="w-8 h-8 rounded bg-slate-700 flex items-center justify-center text-xs font-bold text-white">U</div>
+                  <span class="text-white font-bold">Unitree</span>
+                </div>
+                <span class="text-accent text-xs font-medium px-2 py-0.5 bg-accent/10 rounded">Unicorn</span>
+              </div>
+              <div class="flex items-center justify-between pl-14">
+                <span class="text-xs text-slate-500 uppercase tracking-wider">Valuation</span>
+                <span class="text-white font-display font-bold">¥15B</span>
+              </div>
+            </div>
+            <!-- Agibot -->
+            <div class="glass-card rounded-xl p-4 border border-white/10">
+              <div class="flex items-center justify-between mb-2">
+                <div class="flex items-center gap-3">
+                  <span class="text-slate-400 font-bold text-lg">#4</span>
+                  <div class="w-8 h-8 rounded bg-slate-700 flex items-center justify-center text-xs font-bold text-white">A</div>
+                  <span class="text-white font-bold">Agibot</span>
+                </div>
+                <span class="text-accent text-xs font-medium px-2 py-0.5 bg-accent/10 rounded">Series B</span>
+              </div>
+              <div class="flex items-center justify-between pl-14">
+                <span class="text-xs text-slate-500 uppercase tracking-wider">Valuation</span>
+                <span class="text-white font-display font-bold">¥9.5B</span>
+              </div>
+            </div>
+            <!-- Galbot -->
+            <div class="glass-card rounded-xl p-4 border border-white/10">
+              <div class="flex items-center justify-between mb-2">
+                <div class="flex items-center gap-3">
+                  <span class="text-slate-400 font-bold text-lg">#5</span>
+                  <div class="w-8 h-8 rounded bg-slate-700 flex items-center justify-center text-xs font-bold text-white">G</div>
+                  <span class="text-white font-bold">Galbot</span>
+                </div>
+                <span class="text-accent text-xs font-medium px-2 py-0.5 bg-accent/10 rounded">Series A</span>
+              </div>
+              <div class="flex items-center justify-between pl-14">
+                <span class="text-xs text-slate-500 uppercase tracking-wider">Valuation</span>
+                <span class="text-white font-display font-bold">¥7.2B</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
