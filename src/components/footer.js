@@ -8,11 +8,11 @@ export function createFooter() {
         <div class="col-span-1 space-y-5">
           <a href="/index.html" class="flex items-center gap-3">
             <div class="size-8 bg-primary rounded flex items-center justify-center">
-              <span class="material-symbols-outlined text-white text-lg">precision_manufacturing</span>
+              <span class="material-symbols-outlined text-white text-lg">school</span>
             </div>
-            <span class="text-base font-bold font-display text-white">具身智能研究院</span>
+            <span class="text-base font-bold font-display text-white">徐子钰的调研报告</span>
           </a>
-          <p class="text-slate-500 text-sm leading-relaxed">中国领先的机器人与人工智能垂直领域深度媒体与研究机构。专注于技术底层逻辑与商业落地路径。</p>
+          <p class="text-slate-500 text-sm leading-relaxed">复旦大学高分子科学系课程调研项目。2026中国具身智能行业发展深度研究。</p>
         </div>
         <div>
           <h4 class="text-white font-bold mb-5 text-sm">研究报告</h4>
@@ -32,20 +32,16 @@ export function createFooter() {
           </ul>
         </div>
         <div>
-          <h4 class="text-white font-bold mb-5 text-sm">联系我们</h4>
+          <h4 class="text-white font-bold mb-5 text-sm">调研人信息</h4>
           <ul class="space-y-3 text-slate-500 text-sm">
-            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-slate-400">location_on</span> 上海市徐汇区西岸AI中心</li>
-            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-slate-400">phone</span> 400-888-2026</li>
-            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-slate-400">mail</span> contact@embodied-ai.cn</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-slate-400">location_on</span> 复旦大学 高分子科学系</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-slate-400">badge</span> 学号：25800440037</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-slate-400">mail</span> 25800440037@m.fudan.edu.cn</li>
           </ul>
         </div>
       </div>
-      <div class="flex flex-col md:flex-row items-center justify-between pt-8 border-t border-white/5">
-        <p class="text-slate-600 text-xs">&copy; 2026 具身智能研究院. All Rights Reserved.</p>
-        <div class="flex gap-6 mt-4 md:mt-0">
-          <a class="text-slate-600 text-xs hover:text-slate-400" href="#">服务条款</a>
-          <a class="text-slate-600 text-xs hover:text-slate-400" href="#">隐私政策</a>
-        </div>
+      <div class="flex items-center justify-center pt-8 border-t border-white/5">
+        <p class="text-slate-600 text-xs">&copy; 2026 徐子钰 · 复旦大学高分子科学系</p>
       </div>
     </div>
   `;
